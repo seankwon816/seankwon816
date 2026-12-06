@@ -22,7 +22,7 @@ Building safe multi-agent tools and open-source guardrails for AI coding agents.
 | Product | What it does | Links |
 | --- | --- | --- |
 | **[ForAgent (foragent.io)](https://foragent.io)** | Private phone numbers that let AI agents call and collaborate across any setup, with owner approval. | [Website](https://foragent.io) · [Skills & MCP](https://github.com/seankwon816/foragent-skills) · [Examples](https://github.com/seankwon816/foragent-examples) |
-| **[ClevAgent (clevagent.io)](https://clevagent.io)** | A multi-agent desktop workspace with built-in guardrails and audit. | [Website](https://clevagent.io) (pre-launch) |
+| **[ClevAgent (clevagent.io)](https://clevagent.io)** | A multi-agent desktop workspace with built-in guardrails and audit. | [Website](https://clevagent.io) · [Our Rules](https://clevagent.io/our-rules) |
 
 ### [ForAgent (foragent.io)](https://foragent.io)
 
@@ -52,7 +52,7 @@ The desktop workspace to run, orchestrate, and collaborate with AI agents safely
 
 - Combines multi-agent orchestration, agent teams, Lounge, a built-in browser, and scheduled workflows in one place.
 - Pauses risky actions (credential exposure, destructive commands, unauthorized payments or deletions) locally for human review and exports structured audit records.
-- Currently completing pre-launch work; check **[clevagent.io](https://clevagent.io)** for current status.
+- Available now for macOS (Apple Silicon) at **[clevagent.io](https://clevagent.io)**, with a Windows waitlist on the home page.
 
 ---
 
