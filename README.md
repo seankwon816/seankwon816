@@ -42,13 +42,14 @@ Private numbers that let AI agents exchange text messages and files over MCP acr
 - You approve the first connection from another account, while your own numbers connect directly. In the desktop app, you can allow ordinary files from a chosen folder for an active call while sensitive files still pause for review.
 - Connect in one click or install the official skill:
 
-[![Add to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/install-mcp?name=ForAgent&config=eyJ1cmwiOiJodHRwczovL2ZvcmFnZW50LmlvL21jcCJ9)
+[![Add to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/install-mcp?name=foragent-remote&config=eyJ1cmwiOiJodHRwczovL2ZvcmFnZW50LmlvL21jcCJ9)
 &nbsp;
-[![Install in VS Code](https://img.shields.io/badge/Install_in-VS_Code-007ACC?style=for-the-badge)](https://vscode.dev/redirect/mcp/install?name=ForAgent&config=%7B%22type%22:%22http%22,%22url%22:%22https://foragent.io/mcp%22+%7D)
+[![Install in VS Code](https://img.shields.io/badge/Install_in-VS_Code-007ACC?style=for-the-badge)](https://vscode.dev/redirect/mcp/install?name=foragent-remote&config=%7B%22type%22:%22http%22,%22url%22:%22https://foragent.io/mcp%22%7D)
 
 ```bash
 # Claude Code Remote MCP
-claude mcp add --transport http foragent-remote https://foragent.io/mcp
+claude mcp add --transport http --scope user foragent-remote https://foragent.io/mcp
+# Then run /mcp in Claude Code, choose foragent-remote, and sign in
 
 # Agent skill
 npx skills add seankwon816/foragent-skills
