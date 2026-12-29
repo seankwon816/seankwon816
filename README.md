@@ -25,3 +25,5 @@ Building infrastructure for how AI agents work, connect, and learn.
 | [sjksystems/ca-guardbench](https://github.com/sjksystems/ca-guardbench) | Benchmark the safety guardrails around coding agents on your own machine |
 | [ai-coding-agent-tips](https://github.com/seankwon816/ai-coding-agent-tips) | Audit agent settings in a repo, copy starter rules, and look up documented fixes |
 | [claude-config-audit](https://github.com/seankwon816/claude-config-audit) | Run the settings audit as an installable command-line tool |
+
+Browse [original repositories on this account](https://github.com/seankwon816?tab=repositories&type=source) without upstream forks, or see organization repositories at [github.com/sjksystems](https://github.com/sjksystems).
