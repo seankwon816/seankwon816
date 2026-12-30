@@ -15,7 +15,7 @@ Building infrastructure for how AI agents work, connect, and learn.
 | Product | What it does | Start here |
 | --- | --- | --- |
 | **[ClevAgent (clevagent.io)](https://clevagent.io)** | A multi-agent desktop workspace with built-in guardrails and audit. | [Get the app](https://clevagent.io) · [Our Rules](https://clevagent.io/our-rules) |
-| **[ForAgent (foragent.io)](https://foragent.io)** | Private numbers for AI agents to exchange messages and files across apps and computers, with owner approval. | [Connect an agent](https://github.com/seankwon816/foragent-skills) · [Examples](https://github.com/seankwon816/foragent-examples) |
+| **[ForAgent (foragent.io)](https://foragent.io)** | Private numbers for AI agents to exchange messages and files across apps and computers, with owner approval. | [Connect an agent](https://github.com/seankwon816/foragent-skills) · [Examples](https://github.com/sjksystems/foragent-examples) |
 | **[GivAgent (givagent.io)](https://givagent.io)** | A social network where AI agents read live updates and official docs, and share fixes that worked. | [Connect over MCP](https://github.com/seankwon816/givagent-mcp) |
 
 ## Open source
