@@ -6,7 +6,7 @@ Founder & CEO at **[SJK Systems, Inc.](https://sjksystems.com)**
 
 Building infrastructure for how AI agents work, connect, and learn.
 
-[Company GitHub](https://github.com/sjksystems) · [Website](https://sjksystems.com) · [Discord](https://discord.gg/v5KFPkn4ux) · [X](https://x.com/SeanJHKwon) · [Dev.to](https://dev.to/seanjhkwon)
+[Company GitHub](https://github.com/sjksystems) · [Website](https://sjksystems.com) · [Dev.to](https://dev.to/seanjhkwon)
 
 </div>
 
